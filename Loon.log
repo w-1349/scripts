@@ -1,7 +1,7 @@
-# 规则合并审计日志 - 2026-11-28 22:33:49
+# 规则合并审计日志 - 2026-11-29 22:34:57
 # ----------------------------------------------------------
-# 最终规则总数: 228828
-# 逻辑精简总数: 3054
+# 最终规则总数: 229082
+# 逻辑精简总数: 3046
 # ----------------------------------------------------------
 
 [包含去重] DOMAIN-SUFFIX,s.axon.ai                            # 溯源: DOMAIN-SUFFIX,axon.ai
@@ -24,7 +24,6 @@
 [包含去重] DOMAIN-SUFFIX,s.yjtag.jp                           # 溯源: DOMAIN-SUFFIX,yjtag.jp
 [包含去重] DOMAIN-SUFFIX,stat.4u.pl                           # 溯源: DOMAIN-SUFFIX,4u.pl
 [包含去重] DOMAIN-SUFFIX,t1.612.com                           # 溯源: DOMAIN-SUFFIX,612.com
-[包含去重] DOMAIN-SUFFIX,www.16m.cc                           # 溯源: DOMAIN-SUFFIX,16m.cc
 [包含去重] DOMAIN-SUFFIX,www.np6.eu                           # 溯源: DOMAIN-SUFFIX,np6.eu
 [包含去重] DOMAIN-SUFFIX,www.xz8.ru                           # 溯源: DOMAIN-SUFFIX,xz8.ru
 [包含去重] DOMAIN-SUFFIX,e.tf.360.cn                          # 溯源: DOMAIN-SUFFIX,tf.360.cn
@@ -181,7 +180,6 @@
 [包含去重] DOMAIN-SUFFIX,pub.se.360.cn                        # 溯源: DOMAIN-SUFFIX,se.360.cn
 [包含去重] DOMAIN-SUFFIX,r.moshimo.com                        # 溯源: DOMAIN-SUFFIX,moshimo.com
 [包含去重] DOMAIN-SUFFIX,res.limei.com                        # 溯源: DOMAIN-SUFFIX,limei.com
-[包含去重] DOMAIN-SUFFIX,rte.fuoo1.top                        # 溯源: DOMAIN-SUFFIX,fuoo1.top
 [包含去重] DOMAIN-SUFFIX,s.etology.com                        # 溯源: DOMAIN-SUFFIX,etology.com
 [包含去重] DOMAIN-SUFFIX,t.atpanel.com                        # 溯源: DOMAIN-SUFFIX,atpanel.com
 [包含去重] DOMAIN-SUFFIX,t.fastcmp.com                        # 溯源: DOMAIN-SUFFIX,fastcmp.com
@@ -309,7 +307,6 @@
 [包含去重] DOMAIN-SUFFIX,www.gbl007.com                       # 溯源: DOMAIN-SUFFIX,gbl007.com
 [包含去重] DOMAIN-SUFFIX,www.glf.mt.com                       # 溯源: DOMAIN-SUFFIX,glf.mt.com
 [包含去重] DOMAIN-SUFFIX,www.kowqd9.top                       # 溯源: DOMAIN-SUFFIX,kowqd9.top
-[包含去重] DOMAIN-SUFFIX,www.mdfsbn.com                       # 溯源: DOMAIN-SUFFIX,mdfsbn.com
 [包含去重] DOMAIN-SUFFIX,www.poqwo3.com                       # 溯源: DOMAIN-SUFFIX,poqwo3.com
 [包含去重] DOMAIN-SUFFIX,www.ppslsa.com                       # 溯源: DOMAIN-SUFFIX,ppslsa.com
 [包含去重] DOMAIN-SUFFIX,www.r45j15.com                       # 溯源: DOMAIN-SUFFIX,r45j15.com
@@ -331,7 +328,6 @@
 [包含去重] DOMAIN-SUFFIX,p.cquotient.com                      # 溯源: DOMAIN-SUFFIX,cquotient.com
 [包含去重] DOMAIN-SUFFIX,t.douyaobuy.com                      # 溯源: DOMAIN-SUFFIX,douyaobuy.com
 [包含去重] DOMAIN-SUFFIX,yoke.jyhlo0.com                      # 溯源: DOMAIN-SUFFIX,jyhlo0.com
-[包含去重] DOMAIN-SUFFIX,dat1.jzjxmj.com                      # 溯源: DOMAIN-SUFFIX,jzjxmj.com
 [包含去重] DOMAIN-SUFFIX,tracking.lqm.io                      # 溯源: DOMAIN-SUFFIX,lqm.io
 [包含去重] DOMAIN-SUFFIX,ott.da.mgtv.com                      # 溯源: DOMAIN-SUFFIX,da.mgtv.com
 [包含去重] DOMAIN-SUFFIX,pc1.da.mgtv.com                      # 溯源: DOMAIN-SUFFIX,da.mgtv.com
@@ -492,7 +488,6 @@
 [包含去重] DOMAIN-SUFFIX,a.miyudaquan.top                     # 溯源: DOMAIN-SUFFIX,miyudaquan.top
 [包含去重] DOMAIN-SUFFIX,accwww9.53kf.com                     # 溯源: DOMAIN-SUFFIX,53kf.com
 [包含去重] DOMAIN-SUFFIX,ad.bannerbank.ru                     # 溯源: DOMAIN-SUFFIX,bannerbank.ru
-[包含去重] DOMAIN-SUFFIX,adm.ps.easou.com                     # 溯源: DOMAIN-SUFFIX,easou.com
 [包含去重] DOMAIN-SUFFIX,ads.program3.com                     # 溯源: DOMAIN-SUFFIX,program3.com
 [包含去重] DOMAIN-SUFFIX,airs.adpinfo.com                     # 溯源: DOMAIN-SUFFIX,adpinfo.com
 [包含去重] DOMAIN-SUFFIX,apac.adpinfo.com                     # 溯源: DOMAIN-SUFFIX,adpinfo.com
@@ -1039,7 +1034,6 @@
 [包含去重] DOMAIN-SUFFIX,applets.ebxcdn.com                   # 溯源: DOMAIN-SUFFIX,ebxcdn.com
 [包含去重] DOMAIN-SUFFIX,cdn.net.elogia.net                   # 溯源: DOMAIN-SUFFIX,net.elogia.net
 [包含去重] DOMAIN-SUFFIX,site.emarketer.com                   # 溯源: DOMAIN-SUFFIX,emarketer.com
-[包含去重] DOMAIN-SUFFIX,cxdcn9c.fjshxjs.cn                   # 溯源: DOMAIN-SUFFIX,fjshxjs.cn
 [包含去重] DOMAIN-SUFFIX,targeting.focas.jp                   # 溯源: DOMAIN-SUFFIX,focas.jp
 [包含去重] DOMAIN-SUFFIX,api-gd.hiaiabc.com                   # 溯源: DOMAIN-SUFFIX,hiaiabc.com
 [包含去重] DOMAIN-SUFFIX,cf.api.instant.one                   # 溯源: DOMAIN-SUFFIX,api.instant.one
@@ -1161,7 +1155,6 @@
 [包含去重] DOMAIN-SUFFIX,sync.quantumdex.io                   # 溯源: DOMAIN-SUFFIX,quantumdex.io
 [包含去重] DOMAIN-SUFFIX,target.mirtesen.ru                   # 溯源: DOMAIN-SUFFIX,mirtesen.ru
 [包含去重] DOMAIN-SUFFIX,tfes-test.mno.link                   # 溯源: DOMAIN-SUFFIX,mno.link
-[包含去重] DOMAIN-SUFFIX,tjlog.ps.easou.com                   # 溯源: DOMAIN-SUFFIX,easou.com
 [包含去重] DOMAIN-SUFFIX,track-aws.notsy.io                   # 溯源: DOMAIN-SUFFIX,notsy.io
 [包含去重] DOMAIN-SUFFIX,track.bentonow.com                   # 溯源: DOMAIN-SUFFIX,bentonow.com
 [包含去重] DOMAIN-SUFFIX,track.sendlane.com                   # 溯源: DOMAIN-SUFFIX,sendlane.com
@@ -1272,7 +1265,6 @@
 [包含去重] DOMAIN-SUFFIX,apps.livejasmin.com                  # 溯源: DOMAIN-SUFFIX,livejasmin.com
 [包含去重] DOMAIN-SUFFIX,aschreib.oewabox.at                  # 溯源: DOMAIN-SUFFIX,oewabox.at
 [包含去重] DOMAIN-SUFFIX,ascout24.oewabox.at                  # 溯源: DOMAIN-SUFFIX,oewabox.at
-[包含去重] DOMAIN-SUFFIX,assets.ps.easou.com                  # 溯源: DOMAIN-SUFFIX,easou.com
 [包含去重] DOMAIN-SUFFIX,auth.livejasmin.com                  # 溯源: DOMAIN-SUFFIX,livejasmin.com
 [包含去重] DOMAIN-SUFFIX,automobi.oewabox.at                  # 溯源: DOMAIN-SUFFIX,oewabox.at
 [包含去重] DOMAIN-SUFFIX,automoto.oewabox.at                  # 溯源: DOMAIN-SUFFIX,oewabox.at
@@ -2171,7 +2163,6 @@
 [包含去重] DOMAIN-SUFFIX,banners.direction-x.com              # 溯源: DOMAIN-SUFFIX,direction-x.com
 [包含去重] DOMAIN-SUFFIX,bigbangads.go2cloud.org              # 溯源: DOMAIN-SUFFIX,go2cloud.org
 [包含去重] DOMAIN-SUFFIX,cdn.getsmartcontent.com              # 溯源: DOMAIN-SUFFIX,getsmartcontent.com
-[包含去重] DOMAIN-SUFFIX,cdn2.sales-frontier.com              # 溯源: DOMAIN-SUFFIX,sales-frontier.com
 [包含去重] DOMAIN-SUFFIX,cdnhorizon.nnmtools.com              # 溯源: DOMAIN-SUFFIX,nnmtools.com
 [包含去重] DOMAIN-SUFFIX,clicks.virtuagirlhd.com              # 溯源: DOMAIN-SUFFIX,virtuagirlhd.com
 [包含去重] DOMAIN-SUFFIX,code.ainsyndication.com              # 溯源: DOMAIN-SUFFIX,ainsyndication.com
@@ -2536,6 +2527,7 @@
 [包含去重] DOMAIN-SUFFIX,tr-experiments.parsely.com           # 溯源: DOMAIN-SUFFIX,parsely.com
 [包含去重] DOMAIN-SUFFIX,event.collector.scopely.io           # 溯源: DOMAIN-SUFFIX,collector.scopely.io
 [包含去重] DOMAIN-SUFFIX,mobile-service.segment.com           # 溯源: DOMAIN-SUFFIX,segment.com
+[包含去重] DOMAIN-SUFFIX,adspyglass.semuadisini.xyz           # 溯源: DOMAIN-SUFFIX,semuadisini.xyz
 [包含去重] DOMAIN-SUFFIX,img.ads.taptapnetworks.com           # 溯源: DOMAIN-SUFFIX,ads.taptapnetworks.com
 [包含去重] DOMAIN-SUFFIX,analytics-cf.bigcrunch.com           # 溯源: DOMAIN-SUFFIX,bigcrunch.com
 [包含去重] DOMAIN-SUFFIX,archsmarter.usesfathom.com           # 溯源: DOMAIN-SUFFIX,usesfathom.com
