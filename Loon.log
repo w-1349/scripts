@@ -1,7 +1,7 @@
-# 规则合并审计日志 - 2026-12-01 01:28:16
+# 规则合并审计日志 - 2026-12-02 08:26:38
 # ----------------------------------------------------------
-# 最终规则总数: 229442
-# 逻辑精简总数: 3046
+# 最终规则总数: 232957
+# 逻辑精简总数: 3058
 # ----------------------------------------------------------
 
 [包含去重] DOMAIN-SUFFIX,s.axon.ai                            # 溯源: DOMAIN-SUFFIX,axon.ai
@@ -247,6 +247,7 @@
 [包含去重] DOMAIN-SUFFIX,cn.adpinfo.com                       # 溯源: DOMAIN-SUFFIX,adpinfo.com
 [包含去重] DOMAIN-SUFFIX,cpm.revbid.net                       # 溯源: DOMAIN-SUFFIX,revbid.net
 [包含去重] DOMAIN-SUFFIX,d.otaserve.net                       # 溯源: DOMAIN-SUFFIX,otaserve.net
+[包含去重] DOMAIN-SUFFIX,de.adpinfo.com                       # 溯源: DOMAIN-SUFFIX,adpinfo.com
 [包含去重] DOMAIN-SUFFIX,dlog.hiido.com                       # 溯源: DOMAIN-SUFFIX,hiido.com
 [包含去重] DOMAIN-SUFFIX,dmp.adviad.com                       # 溯源: DOMAIN-SUFFIX,adviad.com
 [包含去重] DOMAIN-SUFFIX,dns.0pengl.com                       # 溯源: DOMAIN-SUFFIX,0pengl.com
@@ -260,6 +261,7 @@
 [包含去重] DOMAIN-SUFFIX,hlog.hiido.com                       # 溯源: DOMAIN-SUFFIX,hiido.com
 [包含去重] DOMAIN-SUFFIX,huis.istats.nl                       # 溯源: DOMAIN-SUFFIX,istats.nl
 [包含去重] DOMAIN-SUFFIX,i.singular.net                       # 溯源: DOMAIN-SUFFIX,singular.net
+[包含去重] DOMAIN-SUFFIX,it.adpinfo.com                       # 溯源: DOMAIN-SUFFIX,adpinfo.com
 [包含去重] DOMAIN-SUFFIX,j.northbeam.io                       # 溯源: DOMAIN-SUFFIX,northbeam.io
 [包含去重] DOMAIN-SUFFIX,js.verisoul.ai                       # 溯源: DOMAIN-SUFFIX,verisoul.ai
 [包含去重] DOMAIN-SUFFIX,klog.hiido.com                       # 溯源: DOMAIN-SUFFIX,hiido.com
@@ -753,6 +755,7 @@
 [包含去重] DOMAIN-SUFFIX,stats.pushloop.io                    # 溯源: DOMAIN-SUFFIX,pushloop.io
 [包含去重] DOMAIN-SUFFIX,svpro7.oewabox.at                    # 溯源: DOMAIN-SUFFIX,oewabox.at
 [包含去重] DOMAIN-SUFFIX,szene1.oewabox.at                    # 溯源: DOMAIN-SUFFIX,oewabox.at
+[包含去重] DOMAIN-SUFFIX,t.orionkeraily.fi                    # 溯源: DOMAIN-SUFFIX,orionkeraily.fi
 [包含去重] DOMAIN-SUFFIX,target.mixi.media                    # 溯源: DOMAIN-SUFFIX,mixi.media
 [包含去重] DOMAIN-SUFFIX,tennis.oewabox.at                    # 溯源: DOMAIN-SUFFIX,oewabox.at
 [包含去重] DOMAIN-SUFFIX,track.adoptim.com                    # 溯源: DOMAIN-SUFFIX,adoptim.com
@@ -1151,9 +1154,11 @@
 [包含去重] DOMAIN-SUFFIX,ssl-top.oewabox.at                   # 溯源: DOMAIN-SUFFIX,oewabox.at
 [包含去重] DOMAIN-SUFFIX,ssl-wko.oewabox.at                   # 溯源: DOMAIN-SUFFIX,oewabox.at
 [包含去重] DOMAIN-SUFFIX,stat.netmonitor.fi                   # 溯源: DOMAIN-SUFFIX,netmonitor.fi
+[包含去重] DOMAIN-SUFFIX,static.denakop.com                   # 溯源: DOMAIN-SUFFIX,denakop.com
 [包含去重] DOMAIN-SUFFIX,stats.addtoany.com                   # 溯源: DOMAIN-SUFFIX,addtoany.com
 [包含去重] DOMAIN-SUFFIX,sync.quantumdex.io                   # 溯源: DOMAIN-SUFFIX,quantumdex.io
 [包含去重] DOMAIN-SUFFIX,target.mirtesen.ru                   # 溯源: DOMAIN-SUFFIX,mirtesen.ru
+[包含去重] DOMAIN-SUFFIX,test.aonunited.com                   # 溯源: DOMAIN-SUFFIX,aonunited.com
 [包含去重] DOMAIN-SUFFIX,tfes-test.mno.link                   # 溯源: DOMAIN-SUFFIX,mno.link
 [包含去重] DOMAIN-SUFFIX,track-aws.notsy.io                   # 溯源: DOMAIN-SUFFIX,notsy.io
 [包含去重] DOMAIN-SUFFIX,track.bentonow.com                   # 溯源: DOMAIN-SUFFIX,bentonow.com
@@ -2081,8 +2086,10 @@
 [包含去重] DOMAIN-SUFFIX,pixel.thoughtmetric.io               # 溯源: DOMAIN-SUFFIX,thoughtmetric.io
 [包含去重] DOMAIN-SUFFIX,qt002x.corp.youdao.com               # 溯源: DOMAIN-SUFFIX,corp.youdao.com
 [包含去重] DOMAIN-SUFFIX,retrieval-bd.duote.com               # 溯源: DOMAIN-SUFFIX,duote.com
+[包含去重] DOMAIN-SUFFIX,rtb-apac-v4.revbid.net               # 溯源: DOMAIN-SUFFIX,revbid.net
 [包含去重] DOMAIN-SUFFIX,rtb-apac.foremedia.net               # 溯源: DOMAIN-SUFFIX,foremedia.net
 [包含去重] DOMAIN-SUFFIX,rtb-useast.denakop.com               # 溯源: DOMAIN-SUFFIX,denakop.com
+[包含去重] DOMAIN-SUFFIX,rtb-uswest.denakop.com               # 溯源: DOMAIN-SUFFIX,denakop.com
 [包含去重] DOMAIN-SUFFIX,rtb.adventurefeeds.com               # 溯源: DOMAIN-SUFFIX,adventurefeeds.com
 [包含去重] DOMAIN-SUFFIX,safetrack.singular.net               # 溯源: DOMAIN-SUFFIX,singular.net
 [包含去重] DOMAIN-SUFFIX,sandbox.livejasmin.com               # 溯源: DOMAIN-SUFFIX,livejasmin.com
@@ -2287,7 +2294,9 @@
 [包含去重] DOMAIN-SUFFIX,retirement.aonunited.com             # 溯源: DOMAIN-SUFFIX,aonunited.com
 [包含去重] DOMAIN-SUFFIX,rtb-eu.vistarsagency.com             # 溯源: DOMAIN-SUFFIX,vistarsagency.com
 [包含去重] DOMAIN-SUFFIX,rtb-useast-v4.revbid.net             # 溯源: DOMAIN-SUFFIX,revbid.net
+[包含去重] DOMAIN-SUFFIX,rtb-useast.foremedia.net             # 溯源: DOMAIN-SUFFIX,foremedia.net
 [包含去重] DOMAIN-SUFFIX,rtb-uswest-v4.revbid.net             # 溯源: DOMAIN-SUFFIX,revbid.net
+[包含去重] DOMAIN-SUFFIX,rtb-uswest.foremedia.net             # 溯源: DOMAIN-SUFFIX,foremedia.net
 [包含去重] DOMAIN-SUFFIX,server10.opentracker.net             # 溯源: DOMAIN-SUFFIX,opentracker.net
 [包含去重] DOMAIN-SUFFIX,server11.opentracker.net             # 溯源: DOMAIN-SUFFIX,opentracker.net
 [包含去重] DOMAIN-SUFFIX,sifomedia.citypaketet.se             # 溯源: DOMAIN-SUFFIX,citypaketet.se
@@ -2577,6 +2586,7 @@
 [包含去重] DOMAIN-SUFFIX,waves.retentionscience.com           # 溯源: DOMAIN-SUFFIX,retentionscience.com
 [包含去重] DOMAIN-SUFFIX,webcasts.partnermcafee.com           # 溯源: DOMAIN-SUFFIX,partnermcafee.com
 [包含去重] DOMAIN-SUFFIX,webpush.adventurefeeds.com           # 溯源: DOMAIN-SUFFIX,adventurefeeds.com
+[包含去重] DOMAIN-SUFFIX,win-dsp-east.nativeads.com           # 溯源: DOMAIN-SUFFIX,nativeads.com
 [包含去重] DOMAIN-SUFFIX,www.agile365enterprise.com           # 溯源: DOMAIN-SUFFIX,agile365enterprise.com
 [包含去重] DOMAIN-SUFFIX,www.consulting.ramboll.com           # 溯源: DOMAIN-SUFFIX,consulting.ramboll.com
 [包含去重] DOMAIN-SUFFIX,www.imaginative-trade7.com           # 溯源: DOMAIN-SUFFIX,imaginative-trade7.com
@@ -2751,6 +2761,7 @@
 [包含去重] DOMAIN-SUFFIX,www.secure.rc-club.ricoh.co.jp       # 溯源: DOMAIN-SUFFIX,secure.rc-club.ricoh.co.jp
 [包含去重] DOMAIN-SUFFIX,www.visionary365enterprise.com       # 溯源: DOMAIN-SUFFIX,visionary365enterprise.com
 [包含去重] DOMAIN-SUFFIX,www.whennotsharingiscaring.com       # 溯源: DOMAIN-SUFFIX,whennotsharingiscaring.com
+[包含去重] DOMAIN-SUFFIX,yynglwtt.cookieinformation.com       # 溯源: DOMAIN-SUFFIX,cookieinformation.com
 [包含去重] DOMAIN-SUFFIX,omahasteaks.com.102.122.207.net      # 溯源: DOMAIN-SUFFIX,207.net
 [包含去重] DOMAIN-SUFFIX,tr.ecologie-shop.espmp-agfr.net      # 溯源: DOMAIN-SUFFIX,espmp-agfr.net
 [包含去重] DOMAIN-SUFFIX,tr.bureauveritas.espmp-aufr.net      # 溯源: DOMAIN-SUFFIX,espmp-aufr.net
@@ -2761,6 +2772,7 @@
 [包含去重] DOMAIN-SUFFIX,hparksendgridstage.branch.rocks      # 溯源: DOMAIN-SUFFIX,branch.rocks
 [包含去重] DOMAIN-SUFFIX,insights-collector.newrelic.com      # 溯源: DOMAIN-SUFFIX,newrelic.com
 [包含去重] DOMAIN-SUFFIX,logs.chatboost-cv.algoage.co.jp      # 溯源: DOMAIN-SUFFIX,chatboost-cv.algoage.co.jp
+[包含去重] DOMAIN-SUFFIX,profile-update.healthgrades.com      # 溯源: DOMAIN-SUFFIX,healthgrades.com
 [包含去重] DOMAIN-SUFFIX,rtb-useast-v4.vistarsagency.com      # 溯源: DOMAIN-SUFFIX,vistarsagency.com
 [包含去重] DOMAIN-SUFFIX,rtb-uswest-v4.vistarsagency.com      # 溯源: DOMAIN-SUFFIX,vistarsagency.com
 [包含去重] DOMAIN-SUFFIX,secure.agile-enterprise-365.com      # 溯源: DOMAIN-SUFFIX,agile-enterprise-365.com
