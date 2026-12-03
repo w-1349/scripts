@@ -1,10 +1,12 @@
-# 规则合并审计日志 - 2026-12-02 08:26:38
+# 规则合并审计日志 - 2026-12-03 13:38:26
 # ----------------------------------------------------------
-# 最终规则总数: 232957
-# 逻辑精简总数: 3058
+# 最终规则总数: 232478
+# 逻辑精简总数: 3061
 # ----------------------------------------------------------
 
 [包含去重] DOMAIN-SUFFIX,s.axon.ai                            # 溯源: DOMAIN-SUFFIX,axon.ai
+[包含去重] DOMAIN-SUFFIX,a.bids.ws                            # 溯源: DOMAIN-SUFFIX,bids.ws
+[包含去重] DOMAIN-SUFFIX,j.bids.ws                            # 溯源: DOMAIN-SUFFIX,bids.ws
 [包含去重] DOMAIN-SUFFIX,a3.ogt.jp                            # 溯源: DOMAIN-SUFFIX,ogt.jp
 [包含去重] DOMAIN-SUFFIX,c.tbex.ru                            # 溯源: DOMAIN-SUFFIX,tbex.ru
 [包含去重] DOMAIN-SUFFIX,msg.71.am                            # 溯源: DOMAIN-SUFFIX,71.am
@@ -2170,6 +2172,7 @@
 [包含去重] DOMAIN-SUFFIX,banners.direction-x.com              # 溯源: DOMAIN-SUFFIX,direction-x.com
 [包含去重] DOMAIN-SUFFIX,bigbangads.go2cloud.org              # 溯源: DOMAIN-SUFFIX,go2cloud.org
 [包含去重] DOMAIN-SUFFIX,cdn.getsmartcontent.com              # 溯源: DOMAIN-SUFFIX,getsmartcontent.com
+[包含去重] DOMAIN-SUFFIX,cdn2.sales-frontier.com              # 溯源: DOMAIN-SUFFIX,sales-frontier.com
 [包含去重] DOMAIN-SUFFIX,cdnhorizon.nnmtools.com              # 溯源: DOMAIN-SUFFIX,nnmtools.com
 [包含去重] DOMAIN-SUFFIX,clicks.virtuagirlhd.com              # 溯源: DOMAIN-SUFFIX,virtuagirlhd.com
 [包含去重] DOMAIN-SUFFIX,code.ainsyndication.com              # 溯源: DOMAIN-SUFFIX,ainsyndication.com
