@@ -1,7 +1,7 @@
-# 规则合并审计日志 - 2026-12-04 14:22:47
+# 规则合并审计日志 - 2026-12-05 22:43:59
 # ----------------------------------------------------------
-# 最终规则总数: 232814
-# 逻辑精简总数: 3061
+# 最终规则总数: 233232
+# 逻辑精简总数: 3062
 # ----------------------------------------------------------
 
 [包含去重] DOMAIN-SUFFIX,s.axon.ai                            # 溯源: DOMAIN-SUFFIX,axon.ai
@@ -369,7 +369,6 @@
 [包含去重] DOMAIN-SUFFIX,dm.cnbanbao.com                      # 溯源: DOMAIN-SUFFIX,cnbanbao.com
 [包含去重] DOMAIN-SUFFIX,drei.oewabox.at                      # 溯源: DOMAIN-SUFFIX,oewabox.at
 [包含去重] DOMAIN-SUFFIX,e.metarouter.io                      # 溯源: DOMAIN-SUFFIX,metarouter.io
-[包含去重] DOMAIN-SUFFIX,ehk.trenhdg.com                      # 溯源: DOMAIN-SUFFIX,trenhdg.com
 [包含去重] DOMAIN-SUFFIX,event.tagtoo.co                      # 溯源: DOMAIN-SUFFIX,tagtoo.co
 [包含去重] DOMAIN-SUFFIX,fakexa.mno.link                      # 溯源: DOMAIN-SUFFIX,mno.link
 [包含去重] DOMAIN-SUFFIX,ga.clearbit.com                      # 溯源: DOMAIN-SUFFIX,clearbit.com
@@ -519,6 +518,7 @@
 [包含去重] DOMAIN-SUFFIX,core.zontera.com                     # 溯源: DOMAIN-SUFFIX,zontera.com
 [包含去重] DOMAIN-SUFFIX,counter.24log.es                     # 溯源: DOMAIN-SUFFIX,24log.es
 [包含去重] DOMAIN-SUFFIX,cpm.applixir.com                     # 溯源: DOMAIN-SUFFIX,applixir.com
+[包含去重] DOMAIN-SUFFIX,cpm.globalsun.io                     # 溯源: DOMAIN-SUFFIX,globalsun.io
 [包含去重] DOMAIN-SUFFIX,cpm.pubgenius.io                     # 溯源: DOMAIN-SUFFIX,pubgenius.io
 [包含去重] DOMAIN-SUFFIX,csm.cxpublic.com                     # 溯源: DOMAIN-SUFFIX,cxpublic.com
 [包含去重] DOMAIN-SUFFIX,dex50.deteql.net                     # 溯源: DOMAIN-SUFFIX,deteql.net
@@ -1130,6 +1130,7 @@
 [包含去重] DOMAIN-SUFFIX,load.gtm.hurra.com                   # 溯源: DOMAIN-SUFFIX,hurra.com
 [包含去重] DOMAIN-SUFFIX,log-verify.mob.com                   # 溯源: DOMAIN-SUFFIX,mob.com
 [包含去重] DOMAIN-SUFFIX,log.intellimize.co                   # 溯源: DOMAIN-SUFFIX,intellimize.co
+[包含去重] DOMAIN-SUFFIX,login.globalsun.io                   # 溯源: DOMAIN-SUFFIX,globalsun.io
 [包含去重] DOMAIN-SUFFIX,med-api.admost.com                   # 溯源: DOMAIN-SUFFIX,admost.com
 [包含去重] DOMAIN-SUFFIX,media.netrefer.com                   # 溯源: DOMAIN-SUFFIX,netrefer.com
 [包含去重] DOMAIN-SUFFIX,monitor.oewabox.at                   # 溯源: DOMAIN-SUFFIX,oewabox.at
@@ -1382,6 +1383,7 @@
 [包含去重] DOMAIN-SUFFIX,stat.botdetector.ru                  # 溯源: DOMAIN-SUFFIX,botdetector.ru
 [包含去重] DOMAIN-SUFFIX,static.addtoany.com                  # 溯源: DOMAIN-SUFFIX,addtoany.com
 [包含去重] DOMAIN-SUFFIX,static.applixir.com                  # 溯源: DOMAIN-SUFFIX,applixir.com
+[包含去重] DOMAIN-SUFFIX,static.globalsun.io                  # 溯源: DOMAIN-SUFFIX,globalsun.io
 [包含去重] DOMAIN-SUFFIX,static.leaddyno.com                  # 溯源: DOMAIN-SUFFIX,leaddyno.com
 [包含去重] DOMAIN-SUFFIX,static.user-red.com                  # 溯源: DOMAIN-SUFFIX,user-red.com
 [包含去重] DOMAIN-SUFFIX,stats.iwebtrack.com                  # 溯源: DOMAIN-SUFFIX,iwebtrack.com
@@ -2851,7 +2853,6 @@
 [包含去重] DOMAIN-SUFFIX,tr.publicisdrugstore.espmp-agfr.net  # 溯源: DOMAIN-SUFFIX,espmp-agfr.net
 [包含去重] DOMAIN-SUFFIX,lets.go.haymarketmedicalnetwork.com  # 溯源: DOMAIN-SUFFIX,go.haymarketmedicalnetwork.com
 [包含去重] DOMAIN-SUFFIX,scontent.xx.fbcdn.net.iberostar.com  # 溯源: DOMAIN-SUFFIX,fbcdn.net.iberostar.com
-[包含去重] DOMAIN-SUFFIX,datacollector-drru.dt.dbankcloud.ru  # 溯源: DOMAIN-SUFFIX,dt.dbankcloud.ru
 [包含去重] DOMAIN-SUFFIX,eu-mobile.events.data.microsoft.com  # 溯源: DOMAIN-SUFFIX,events.data.microsoft.com
 [包含去重] DOMAIN-SUFFIX,eu-office.events.data.microsoft.com  # 溯源: DOMAIN-SUFFIX,events.data.microsoft.com
 [包含去重] DOMAIN-SUFFIX,japan.secureforms.partnermcafee.com  # 溯源: DOMAIN-SUFFIX,partnermcafee.com
