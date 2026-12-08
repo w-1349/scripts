@@ -1,6 +1,6 @@
-# 规则合并审计日志 - 2026-12-08 01:35:46
+# 规则合并审计日志 - 2026-12-09 01:13:07
 # ----------------------------------------------------------
-# 最终规则总数: 234003
+# 最终规则总数: 235609
 # 逻辑精简总数: 3062
 # ----------------------------------------------------------
 
@@ -547,7 +547,6 @@
 [包含去重] DOMAIN-SUFFIX,m1.51kaowang.com                     # 溯源: DOMAIN-SUFFIX,51kaowang.com
 [包含去重] DOMAIN-SUFFIX,mcm.justbaat.org                     # 溯源: DOMAIN-SUFFIX,justbaat.org
 [包含去重] DOMAIN-SUFFIX,pix.sniperlog.ru                     # 溯源: DOMAIN-SUFFIX,sniperlog.ru
-[包含去重] DOMAIN-SUFFIX,pixel.sojern.com                     # 溯源: DOMAIN-SUFFIX,sojern.com
 [包含去重] DOMAIN-SUFFIX,play.adtonos.com                     # 溯源: DOMAIN-SUFFIX,adtonos.com
 [包含去重] DOMAIN-SUFFIX,receive.wmcdp.io                     # 溯源: DOMAIN-SUFFIX,wmcdp.io
 [包含去重] DOMAIN-SUFFIX,rmcdn.f.2mdn.net                     # 溯源: DOMAIN-SUFFIX,2mdn.net
@@ -693,7 +692,6 @@
 [包含去重] DOMAIN-SUFFIX,audi4e.oewabox.at                    # 溯源: DOMAIN-SUFFIX,oewabox.at
 [包含去重] DOMAIN-SUFFIX,b1.hentaibaka.one                    # 溯源: DOMAIN-SUFFIX,hentaibaka.one
 [包含去重] DOMAIN-SUFFIX,banks.adpinfo.com                    # 溯源: DOMAIN-SUFFIX,adpinfo.com
-[包含去重] DOMAIN-SUFFIX,beacon.sojern.com                    # 溯源: DOMAIN-SUFFIX,sojern.com
 [包含去重] DOMAIN-SUFFIX,bls.adalliance.io                    # 溯源: DOMAIN-SUFFIX,adalliance.io
 [包含去重] DOMAIN-SUFFIX,bob-a1at.mno.link                    # 溯源: DOMAIN-SUFFIX,mno.link
 [包含去重] DOMAIN-SUFFIX,cdn.onesignal.com                    # 溯源: DOMAIN-SUFFIX,onesignal.com
@@ -1105,6 +1103,7 @@
 [包含去重] DOMAIN-SUFFIX,crt.livejasmin.com                   # 溯源: DOMAIN-SUFFIX,livejasmin.com
 [包含去重] DOMAIN-SUFFIX,dmp.eland-tech.com                   # 溯源: DOMAIN-SUFFIX,eland-tech.com
 [包含去重] DOMAIN-SUFFIX,docfind.oewabox.at                   # 溯源: DOMAIN-SUFFIX,oewabox.at
+[包含去重] DOMAIN-SUFFIX,dtde-test.mno.link                   # 溯源: DOMAIN-SUFFIX,mno.link
 [包含去重] DOMAIN-SUFFIX,ed1.comcastbiz.com                   # 溯源: DOMAIN-SUFFIX,comcastbiz.com
 [包含去重] DOMAIN-SUFFIX,enerweb.oewabox.at                   # 溯源: DOMAIN-SUFFIX,oewabox.at
 [包含去重] DOMAIN-SUFFIX,esca-test.mno.link                   # 溯源: DOMAIN-SUFFIX,mno.link
@@ -1172,6 +1171,7 @@
 [包含去重] DOMAIN-SUFFIX,tracking.veoxa.com                   # 溯源: DOMAIN-SUFFIX,veoxa.com
 [包含去重] DOMAIN-SUFFIX,umini.shujupie.com                   # 溯源: DOMAIN-SUFFIX,shujupie.com
 [包含去重] DOMAIN-SUFFIX,us-pub.dengage.com                   # 溯源: DOMAIN-SUFFIX,dengage.com
+[包含去重] DOMAIN-SUFFIX,vfuk-test.mno.link                   # 溯源: DOMAIN-SUFFIX,mno.link
 [包含去重] DOMAIN-SUFFIX,webprog.oewabox.at                   # 溯源: DOMAIN-SUFFIX,oewabox.at
 [包含去重] DOMAIN-SUFFIX,wienerz.oewabox.at                   # 溯源: DOMAIN-SUFFIX,oewabox.at
 [包含去重] DOMAIN-SUFFIX,willhab.oewabox.at                   # 溯源: DOMAIN-SUFFIX,oewabox.at
@@ -1543,7 +1543,6 @@
 [包含去重] DOMAIN-SUFFIX,litags.feedblitz.com                 # 溯源: DOMAIN-SUFFIX,feedblitz.com
 [包含去重] DOMAIN-SUFFIX,logger-test.mno.link                 # 溯源: DOMAIN-SUFFIX,mno.link
 [包含去重] DOMAIN-SUFFIX,login.showcasead.com                 # 溯源: DOMAIN-SUFFIX,showcasead.com
-[包含去重] DOMAIN-SUFFIX,marketing.sojern.com                 # 溯源: DOMAIN-SUFFIX,sojern.com
 [包含去重] DOMAIN-SUFFIX,media.adrevolver.com                 # 溯源: DOMAIN-SUFFIX,adrevolver.com
 [包含去重] DOMAIN-SUFFIX,mng1.clickalyzer.com                 # 溯源: DOMAIN-SUFFIX,clickalyzer.com
 [包含去重] DOMAIN-SUFFIX,monster.branch.rocks                 # 溯源: DOMAIN-SUFFIX,branch.rocks
@@ -2501,6 +2500,7 @@
 [包含去重] DOMAIN-SUFFIX,pixeltrack.clientgear.com            # 溯源: DOMAIN-SUFFIX,clientgear.com
 [包含去重] DOMAIN-SUFFIX,promotion.partnercash.com            # 溯源: DOMAIN-SUFFIX,partnercash.com
 [包含去重] DOMAIN-SUFFIX,pspcave.uk.intellitxt.com            # 溯源: DOMAIN-SUFFIX,intellitxt.com
+[包含去重] DOMAIN-SUFFIX,reinsurance.aonunited.com            # 溯源: DOMAIN-SUFFIX,aonunited.com
 [包含去重] DOMAIN-SUFFIX,rtb-eu.adventurefeeds.com            # 溯源: DOMAIN-SUFFIX,adventurefeeds.com
 [包含去重] DOMAIN-SUFFIX,rtb-uswest.showcasead.com            # 溯源: DOMAIN-SUFFIX,showcasead.com
 [包含去重] DOMAIN-SUFFIX,rtb2-useast.foremedia.net            # 溯源: DOMAIN-SUFFIX,foremedia.net
