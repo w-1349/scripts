@@ -1,0 +1,106 @@
+name: Telegram
+description: Telegram外部链接跳转，可选目标客户端为Telegram、Swiftgram、Nagram、Turrit、iMe、Nicegram、Lingogram，默认选择Telegram跳转至官方客户端。
+compat_arguments:
+  tgapp: Telegram
+  PROXY: PROXY
+compat_arguments_schema:
+  tgapp:
+    name: 跳转至对应客户端
+    default_value: Telegram
+    options:
+    - Telegram
+    - Swiftgram
+    - Nagram
+    - Turrit
+    - iMe
+    - Nicegram
+    - Lingogram
+  PROXY:
+    name: PROXY
+    description: 代理规则使用的策略
+    default_value: PROXY
+open_url: https://apps.apple.com/app/id686449807
+author: sooyaaabo[https://github.com/sooyaaabo]
+homepage: https://loonlab.103516.xyz/Plugin/
+icon: https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/Telegram-01.png
+dns: {}
+rules:
+- domain_suffix:
+    match: nagram.app
+    policy: PROXY
+- domain_suffix:
+    match: swiftgram.app
+    policy: PROXY
+- domain_suffix:
+    match: iturrit.com
+    policy: PROXY
+- domain_suffix:
+    match: imem.app
+    policy: PROXY
+- domain_suffix:
+    match: nicegram.app
+    policy: PROXY
+- domain_suffix:
+    match: nicegram.cloud
+    policy: PROXY
+- domain_suffix:
+    match: intentchat.app
+    policy: PROXY
+rewrites:
+- match: {}
+  actions:
+  - redirect:
+      status: 307
+      location: tg://resolve?domain=${2}
+  disabled: true
+- match: ^(https?://)?(?:t\.me|telegram\.(?:me|dog))/(.+)
+  actions:
+  - redirect:
+      status: 307
+      location: sg://resolve?domain=${2}
+- match: {}
+  actions:
+  - redirect:
+      status: 307
+      location: na://resolve?domain=${2}
+  disabled: true
+- match: {}
+  actions:
+  - redirect:
+      status: 307
+      location: turrit://resolve?domain=${2}
+  disabled: true
+- match: {}
+  actions:
+  - redirect:
+      status: 307
+      location: ime://resolve?domain=${2}
+  disabled: true
+- match: {}
+  actions:
+  - redirect:
+      status: 307
+      location: ng://resolve?domain=${2}
+  disabled: true
+- match: {}
+  actions:
+  - redirect:
+      status: 307
+      location: lingo://resolve?domain=${2}
+  disabled: true
+- name: '[Telegram]t.me重定向'
+  match: (?i)^https?://(t\.me|telegram\.(me|dog))/(.+)
+  actions:
+  - response_script:
+      name: '[Telegram]t.me重定向'
+      url: https://loon.103516.xyz/Script/Telegram/Telegram.redirect.js
+      env:
+        _compat.$argument: '{"tgapp":"Swiftgram"}'
+        _compat.$argument_json: '1'
+      timeout: 20
+mitm:
+  hostnames:
+    includes:
+    - t.me
+    - telegram.me
+    - telegram.dog
