@@ -1,0 +1,239 @@
+name: 闲鱼
+description: 过滤闲鱼广告
+open_url: https://apps.apple.com/app/id510909506
+author: RuCu6[https://github.com/RuCu6], ZenmoFeiShi[https://github.com/ZenmoFeiShi], ishowshu[https://github.com/ishowshu], 可莉🅥[https://github.com/luestr/ProxyResource/blob/main/README.md]
+homepage: https://loonlab.103516.xyz/Plugin/
+icon: https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/Goofish.png
+dns: {}
+rules:
+- domain_suffix:
+    match: iyes.youku.com
+    policy: REJECT
+- and:
+    match:
+    - url_regex:
+        match: ^http://.+/amdc/mobileDispatch
+    - user_agent:
+        match: '%E9%97%B2%E9%B1%BC*'
+    policy: REJECT
+rewrites:
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idlecommerce\.splash\.ads/
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idlehome\.widget\.refresh\.get/
+  actions:
+  - response_body:
+      jq: .data.homeTopList = []
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idle\.home\.whale\.modulet/
+  actions:
+  - response_body:
+      jq: .data.container.sections |= map(select(.template.name == "fish_home_miniapp"))
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idle\.user\.strategy\.list/
+  actions:
+  - response_body:
+      jq: del(.data)
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idle\.fun\.follow\.feed\.list/
+  actions:
+  - response_body:
+      jq: .data.sections|=map(select(.cardType==2001))
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idlehome\.home\.community/
+  actions:
+  - response_body:
+      jq: .data.feedsList |= map(select(.template.name == "idlefish_home_new_commodity_card" or .template.name == "idlefish_home_new_content_card"))
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idle\.item\.recommend\.list/
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idlehome\.home\.newitem\.page/
+  actions:
+  - response_body:
+      jq: .data.sections |= map(select(.data.clickParam.args.cardType as $ct | $ct != "banner" and $ct != "mamaAD"))
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idle\.local\.near\.by\.corner\.info/
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idle\.local\.home\.top/
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idle\.item\.buy\.feeds/
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idlemtopsearch\.search\.shade/
+  actions:
+  - response_body:
+      jq: del(.data)
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idlehome\.magic\.home\.page\.list/
+  actions:
+  - response_body:
+      jq: delpaths([["data","topList"]])
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idlemtopsearch\.search\.discover/1\.0
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idlemtopsearch\.item\.search\.activate/
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idle\.playboy\.recommend/1\.0
+  actions:
+  - respond:
+      status: 404
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idle\.trade\.full\.info/
+  actions:
+  - response_body:
+      jq: .data.components |= map(select(.render != "recommendTabVO"))
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idle\.item\.resell\.recommendorhotcate/1\.0
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idlehome\.idle\.coin\.nextfresh/1\.0
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.idle\.trade\.item\.recommend\.render/
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idlemtopsearch\.detailpage\.search\.shade/
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idlemessage\.user\.query\.top\.resource
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idle\.item\.recommend\.tab
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idle\.group\.myself\.banner/
+  actions:
+  - response_body:
+      jq: .data.bannerList = []
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idle\.playboy\.recommend/2\.0
+  actions:
+  - response_body:
+      jq: .data.recommends = [] | .data.items = [] | .data.next = false
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idle\.fun\.follow\.often\.visit/
+  actions:
+  - response_body:
+      jq: .data.sections = []
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idle\.circle\.myself\.banner/1\.0
+  actions:
+  - response_body:
+      jq: .data.bannerList = []
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idle\.circle\.visited/1\.0
+  actions:
+  - response_body:
+      jq: .data.visitedCircleList = []
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idlemtopsearch\.search\.activate\.tablist/
+  actions:
+  - response_body:
+      jq: .data.tabList = []
+- match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idle\.trade\.order\.render/
+  actions:
+  - response_body:
+      jq: del(.data.bottomBarVO.benefitPointAtmosphere) | .data.components |= map(select(.render != "meanTimeBuyVO"))
+- name: '[闲鱼]商品信息流广告'
+  match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idlehome\.home\.nextfresh/
+  actions:
+  - response_script:
+      name: '[闲鱼]商品信息流广告'
+      url: https://raw.githubusercontent.com/ishowshu/qx/main/script/goofish.js
+      timeout: 20
+      body_required: true
+- name: '[闲鱼]定位地区页面的信息流广告'
+  match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idle\.local\.home/
+  actions:
+  - response_script:
+      name: '[闲鱼]定位地区页面的信息流广告'
+      url: https://raw.githubusercontent.com/ishowshu/qx/main/script/goofish.js
+      timeout: 20
+      body_required: true
+- name: '[闲鱼]个人主页'
+  match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.idle\.user\.page\.my\.adapter/
+  actions:
+  - response_script:
+      name: '[闲鱼]个人主页'
+      url: https://raw.githubusercontent.com/ishowshu/qx/main/script/goofish.js
+      timeout: 20
+      body_required: true
+- name: '[闲鱼]首页顶部频道菜单'
+  match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idlehome\.home\.circle\.list/
+  actions:
+  - response_script:
+      name: '[闲鱼]首页顶部频道菜单'
+      url: https://raw.githubusercontent.com/ishowshu/qx/main/script/goofish.js
+      timeout: 20
+      body_required: true
+- name: '[闲鱼]商品详情页周边推荐'
+  match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idle\.local\.nearby\.itemdetail\.enter/
+  actions:
+  - response_script:
+      name: '[闲鱼]商品详情页周边推荐'
+      url: https://raw.githubusercontent.com/ishowshu/qx/main/script/goofish.js
+      timeout: 20
+      body_required: true
+- name: '[闲鱼]搜索结果信息流广告'
+  match: (?i)^https://g-acs\.m\.goofish\.com/gw/mtop\.taobao\.idlemtopsearch\.search/
+  actions:
+  - response_script:
+      name: '[闲鱼]搜索结果信息流广告'
+      url: https://raw.githubusercontent.com/ishowshu/qx/main/script/goofish.js
+      timeout: 20
+      body_required: true
+- name: '[闲鱼]同城页横幅广告'
+  match: (?i)^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idle\.local\.flow\.plat\.section/
+  actions:
+  - response_script:
+      name: '[闲鱼]同城页横幅广告'
+      url: https://raw.githubusercontent.com/ishowshu/qx/main/script/goofish.js
+      timeout: 20
+      body_required: true
+mitm:
+  hostnames:
+    includes:
+    - acs.m.goofish.com
+    - g-acs.m.goofish.com
