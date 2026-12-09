@@ -1,0 +1,144 @@
+name: 百度网盘
+description: 过滤百度网盘广告，解锁部分SVIP功能。
+open_url: https://apps.apple.com/app/id547166701
+author: 可莉🅥[https://github.com/luestr/ProxyResource/blob/main/README.md], ddgksf2013[https://github.com/ddgksf2013], chxm1023[https://github.com/chxm1023]
+homepage: https://loonlab.103516.xyz/Plugin/
+icon: https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/BaiduNetDisk.png
+dns: {}
+rewrites:
+- match: (?i)^https://pan\.baidu\.com/api/getconfig\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://pan\.baidu\.com/api/getsyscfg\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://pan\.baidu\.com/api/taskscore/tasklist\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://pan\.baidu\.com/act/api/activityentry\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://pan\.baidu\.com/rest/\d\.\d/pcs/adv\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://pan\.baidu\.com/api/plugin/get\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://pan\.baidu\.com/recommend/query/list\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://pan\.baidu\.com/feed/kingkongdistrict\?
+  actions:
+  - response_body:
+      jq: .data.data |= map(select(.type != "novel" and .type != "shortplay" and .type != "print" and .type != "job_hunt"))
+- match: (?i)^https?://.*baidu\.com/rest/.*/membership/proxy/guide
+  actions:
+  - respond:
+      status: 200
+- match: (?i)^https?://pan\.baidu\.com/act/v\d/(bchannel|welfare)/list
+  actions:
+  - respond:
+      status: 200
+- match: (?i)^https://pan\.baidu\.com/feed/hotlist
+  actions:
+  - respond:
+      status: 200
+- match: (?i)^https?://.*zhangyuyidong\.cn/api/zysdk
+  actions:
+  - respond:
+      status: 200
+- match: (?i)^https://pan\.baidu\.com/queryintent/queryhint
+  actions:
+  - respond:
+      status: 200
+- match: (?i)^https://pan\.baidu\.com/coins/center/notice
+  actions:
+  - respond:
+      status: 200
+- match: (?i)^https://pan\.baidu\.com/recommend/shortseries/list
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- name: '[百度网盘]移除广告推广'
+  match: (?i)^https?://afd\.baidu\.com/afd/entry
+  actions:
+  - response_script:
+      name: '[百度网盘]移除广告推广'
+      url: https://ddgksf2013.top/scripts/bdpan.ads.js
+      timeout: 20
+      body_required: true
+- name: '[百度网盘]移除首页信息流广告'
+  match: (?i)^https://pan\.baidu\.com/feed/cardinfos
+  actions:
+  - response_script:
+      name: '[百度网盘]移除首页信息流广告'
+      url: https://ddgksf2013.top/scripts/bdpan.ads.js
+      timeout: 20
+      body_required: true
+- name: '[百度网盘]移除游戏广告'
+  match: (?i)^https://pan\.baidu\.com/rest/.*/membership/user\?method=gamecenter
+  actions:
+  - response_script:
+      name: '[百度网盘]移除游戏广告'
+      url: https://ddgksf2013.top/scripts/bdpan.ads.js
+      timeout: 20
+      body_required: true
+- name: '[百度网盘]会员权益@chxm1023'
+  match: (?i)^https?://pan\.baidu\.com/(act/.+/(activityentry|bchannel|cardwelfare|skin)|rest/.+/(membership/user|pcs/adv)|feed/cardinfos|api/(user/getinfo|quota|loginstatus|account/getprivilege)|buy/ad/conf|wap/vip|coins/taskcenter/homensr)
+  actions:
+  - response_script:
+      name: '[百度网盘]会员权益@chxm1023'
+      url: https://raw.githubusercontent.com/chxm1023/Rewrite/main/bdcloud.js
+      timeout: 20
+      body_required: true
+- name: '[百度网盘]倍速播放@ddgksf2013'
+  match: (?i)^https://pan\.baidu\.com/api/streaming\?app_id=\d+&type=M3U8_HQ_1080
+  actions:
+  - request_script:
+      name: '[百度网盘]倍速播放@ddgksf2013'
+      url: https://ddgksf2013.top/scripts/bdpan.unlock.js
+      timeout: 20
+- name: '[百度网盘]倍速播放@ddgksf2013'
+  match: (?i)^https://pan\.baidu\.com/rest/.*/membership/user
+  actions:
+  - response_script:
+      name: '[百度网盘]倍速播放@ddgksf2013'
+      url: https://ddgksf2013.top/scripts/bdpan.unlock.js
+      timeout: 20
+      body_required: true
+mitm:
+  hostnames:
+    includes:
+    - pan.baidu.com
+    - afd.baidu.com
