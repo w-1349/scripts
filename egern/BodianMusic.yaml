@@ -1,0 +1,192 @@
+name: 波点音乐
+description: |-
+  过滤波点音乐广告，解锁会员功能。
+  使用前请在BoxJS中添加订阅https://raw.githubusercontent.com/Yuheng0101/X/main/Tasks/boxjs.json并同意相关免责声明，或添加持久化数据「KUWO_AGREE 我同意」。
+compat_arguments:
+  BodianMusic-Crack: 'false'
+compat_arguments_schema:
+  BodianMusic-Crack:
+    name: BodianMusic-Crack
+    description: 是否解锁波点音乐会员功能
+    default_value: 'false'
+    options:
+    - 'true'
+    - 'false'
+open_url: https://apps.apple.com/app/id1541981555
+author: 可莉🅥[https://github.com/luestr/ProxyResource/blob/main/README.md], ZenmoFeiShi[https://github.com/ZenmoFeiShi], mist-whisper[https://github.com/mist-whisper], GieGie777[https://t.me/GieGie777]
+homepage: https://loonlab.103516.xyz/Plugin/
+icon: https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/BodianMusic.png
+dns: {}
+rewrites:
+- match: (?i)^https://ad\.tencentmusic\.com/config/uni
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://bd-api\.kuwo\.cn/api/(play|service|advert)/advert/
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https?://h5s\.kuwo\.cn/m/bd_launch_popup/index
+  actions:
+  - respond:
+      status: 404
+- match: (?i)^https://bd-api\.kuwo\.cn/api/service/conf/all\?
+  actions:
+  - response_body:
+      jq: delpaths([["data","groupSign","adStartAppDialog"],["data","groupSign","adGuideTest"],["data","groupSign","playTips"],["data","groupSign","adExitChange"],["data","conf","adGuidePopCount"],["data","conf","adDownListOpen"]])
+- match: (?i)^https://bd-api\.kuwo\.cn/api/service/conf/all\?
+  actions:
+  - response_body:
+      jq: setpath(["data","conf","flowControlConfig","uploadEnable"]; false) | setpath(["data","conf","flowControlConfig","p2pEnable"]; false)
+- match: (?i)^https://ab-bodian\.kuwo\.cn/abtest/ui/info\?
+  actions:
+  - response_body:
+      jq: delpaths([["data","mapTestInfo","CommentADPosition"],["data","mapTestInfo","DiscoverADPosition"],["data","mapTestInfo","DownloadAd"],["data","mapTestInfo","FreeModVoiceReminder"],["data","mapTestInfo","GamesTrans"],["data","mapTestInfo","bodianmvdialog"],["data","mapTestInfo","MvTryShowAds"],["data","mapTestInfo","insert"]])
+- match: (?i)^https://bd-api\.kuwo\.cn/api/service/global/config/scene\?
+  actions:
+  - response_body:
+      jq: delpaths([["data","iosP2PCacheEnable"],["data","warmStartDialog"],["data","adsNotFinishVipPop4DayInterval"]])
+- match: (?i)^https://bd-api\.kuwo\.cn/api/service/global/config/scene\?
+  actions:
+  - response_body:
+      jq: setpath(["data","showShopEntry"]; false) | setpath(["data","iosP2pEnableSendDataLimit"]; 1)
+- match: (?i)^https://bd-api\.kuwo\.cn/api/service/banner/
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://bd-api\.kuwo\.cn/api/ucenter/vip/give/config\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://bd-api\.kuwo\.cn/api/search/topic/word/list\?
+  actions:
+  - response_body:
+      jq: delpaths([["data","hotTopic"],["data","searchFind"],["data","globalJumpInfo"],["data","hotWord"]])
+- match: (?i)^https://bd-api\.kuwo\.cn/api/service/home/index\?
+  actions:
+  - response_body:
+      jq: .data.moduleList |= map(select(.type | tostring | (. != "8" and . != "5" and . != "1" and . != "9" and . != "6")))
+- match: (?i)^https://bd-api\.kuwo\.cn/api/service/home/module\?.*&moduleId=6
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://bd-api\.kuwo\.cn/api/service/music/recommendList\?
+  actions:
+  - response_body:
+      jq: .data.musicList[] |= del(.showAd)
+- match: (?i)^https://bd-api\.kuwo\.cn/api/advert/earning/app/config\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://bd-api\.kuwo\.cn/api/comments/v3/topInfo\?
+  actions:
+  - response_body:
+      jq: delpaths([["data","putao"],["data","bannerVos"]])
+- match: (?i)^https://bd-api\.kuwo\.cn/api/pay/vip/lowPriceText\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://bd-api\.kuwo\.cn/api/service/global/config/vipEnter\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://bd-api\.kuwo\.cn/api/popup/
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://bd-api\.kuwo\.cn/api/pay/vip/invitation/swell/popup\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://bd-api\.kuwo\.cn/api/service/version/popup\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://bd-api\.kuwo\.cn/api/pay/vip/invitation/assist/popup\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://bd-api\.kuwo\.cn/api/pay/h5/common/popup\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://bd-api\.kuwo\.cn/api/service/resource/recommend\?
+  actions:
+  - response_body:
+      jq: .data.resourceList[] |= del(.resource)
+- match: (?i)^https://bd-api\.kuwo\.cn/api/voice/room/v2/sidebar
+  actions:
+  - response_body:
+      jq: (.data) = {}
+- name: '[波点音乐]会员Crack'
+  match: (?i)^https?://(?:(?:bd-api|h5app|bodianyin|ab-bodian)\.kuwo\.cn/(?:api/(?:ucenter/users/(?:pub|login)|play/(?:music/v2/(?:audioUrl|checkRight)|advert/info)|service/(?:music/(?:info|download/(?:info|config))|home/module|global/config/(?:scene|vipEnter)|banner/positions|advert/config)|search/topic/word/list|pay/(?:vip/(?:invitation/(?:assist/popup|swell)|lowPriceText)|sp/actVip|audition/url)|advert/free/config|popup/start/info|abtest/ui/info|rec/feed)|abtest/ui/info)|us\.l\.qq\.com/exapp|xs\.gdt\.qq\.com/style_factory/template_list)
+  actions:
+  - response_script:
+      name: '[波点音乐]会员Crack'
+      url: https://raw.githubusercontent.com/WeiGiegie/666/main/bdyy.js
+      timeout: 60
+      body_required: true
+mitm:
+  hostnames:
+    includes:
+    - 39.156.12*.*:443
+    - 39.156.121.20:443
+    - 39.156.121.21:443
+    - 39.156.121.60:80
+    - 39.156.121.65:443
+    - 39.156.121.*:443
+    - 39.156.123.46
+    - 39.156.123.46:443
+    - 101.42.133.54:443
+    - 111.30.171.170:443
+    - '*.kuwo.*'
+    - '*.l.qq.com'
+    - ab-bodian.kuwo.cn
+    - ab-bodian.kuwo.cn:443
+    - ad.tencentmusic.com
+    - bd-api.kuwo.cn
+    - bd-api.kuwo.cn:443
+    - bd-api.kuwo.com
+    - bodianimgcdn.kuwo.cn
+    - h5app.kuwo.cn
+    - h5s.kuwo.cn
+    - xs.gdt.qq.com
