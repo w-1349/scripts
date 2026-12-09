@@ -1,0 +1,53 @@
+name: 中国联通
+description: 过滤中国联通广告
+open_url: https://apps.apple.com/app/id416457422
+author: mist-whisper[https://github.com/mist-whisper]
+homepage: https://loonlab.103516.xyz/Plugin/
+icon: https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/ChinaUnicom.png
+dns: {}
+rules:
+- domain:
+    match: m1.ad.10010.com
+    policy: REJECT
+rewrites:
+- match: (?i)^https://m\.client\.10010\.com/search_service/tyfbSearch/searchDiscoverListExpress
+  actions:
+  - response_body:
+      jq: .data = []
+- match: (?i)^https://m\.client\.10010\.com/search_service/search/searchScrollWord
+  actions:
+  - response_body:
+      jq: .["113000004"] = []
+- match: (?i)^https://m\.client\.10010\.com/clientIndex/v1/api/navHome
+  actions:
+  - response_body:
+      jq: .datas.homeTopMenuItems |= map(select(.menuName != "通通" and .menuName != "vowifi" and .menuName != "签到" and .menuName != ""))
+- match: (?i)^https://m\.client\.10010\.com/clientIndex/homefusion/fuInter
+  actions:
+  - response_body:
+      jq: del(.["HomeFusion.backGroundQuery"], .["HomeFusion.fuchuangAdv_A8"], .["HomeFusion.bottomLabel"])
+- match: (?i)^https://m\.client\.10010\.com/clientMyPage/v1/api/myWallet
+  actions:
+  - response_body:
+      jq: .data.payShowFlag = false
+- match: (?i)^https?://m\.client\.10010\.com/mobileserviceimportant/customer/querySmartServicekhd.htm
+  actions:
+  - respond:
+      status: 404
+- match: (?i)^https?://m\.client\.10010\.com/clientIndex/api/v1/index/queryIndexExclusiveOffers
+  actions:
+  - respond:
+      status: 404
+- match: (?i)^https?://m\.client\.10010\.com/clientMyPage/v\d/api/(myWallet|myPoints|myColorfulRingtone|newUserInfo|getDeviceInfo)
+  actions:
+  - response_body:
+      jq: .data={}
+- match: (?i)^https?://img\.client\.10010\.com/homejingxuan12/js/(pubuliu|1homeView)
+  actions:
+  - respond:
+      status: 404
+mitm:
+  hostnames:
+    includes:
+    - m.client.10010.com
+    - img.client.10010.com
