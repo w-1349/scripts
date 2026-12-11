@@ -1,7 +1,7 @@
-# 规则合并审计日志 - 2026-12-11 05:25:10
+# 规则合并审计日志 - 2026-12-12 06:27:11
 # ----------------------------------------------------------
-# 最终规则总数: 236313
-# 逻辑精简总数: 3062
+# 最终规则总数: 236847
+# 逻辑精简总数: 3065
 # ----------------------------------------------------------
 
 [包含去重] DOMAIN-SUFFIX,s.axon.ai                            # 溯源: DOMAIN-SUFFIX,axon.ai
@@ -267,7 +267,6 @@
 [包含去重] DOMAIN-SUFFIX,j.northbeam.io                       # 溯源: DOMAIN-SUFFIX,northbeam.io
 [包含去重] DOMAIN-SUFFIX,js.verisoul.ai                       # 溯源: DOMAIN-SUFFIX,verisoul.ai
 [包含去重] DOMAIN-SUFFIX,klog.hiido.com                       # 溯源: DOMAIN-SUFFIX,hiido.com
-[包含去重] DOMAIN-SUFFIX,log.ablyft.com                       # 溯源: DOMAIN-SUFFIX,ablyft.com
 [包含去重] DOMAIN-SUFFIX,m.adtiming.com                       # 溯源: DOMAIN-SUFFIX,adtiming.com
 [包含去重] DOMAIN-SUFFIX,matomy.adk2.co                       # 溯源: DOMAIN-SUFFIX,adk2.co
 [包含去重] DOMAIN-SUFFIX,mlog.hiido.com                       # 溯源: DOMAIN-SUFFIX,hiido.com
@@ -1246,6 +1245,7 @@
 [包含去重] DOMAIN-SUFFIX,125.net.jumia.co.ke                  # 溯源: DOMAIN-SUFFIX,net.jumia.co.ke
 [包含去重] DOMAIN-SUFFIX,71-177.net.jumia.ma                  # 溯源: DOMAIN-SUFFIX,net.jumia.ma
 [包含去重] DOMAIN-SUFFIX,webevents.kayzen.io                  # 溯源: DOMAIN-SUFFIX,kayzen.io
+[包含去重] DOMAIN-SUFFIX,fe29jf323.kesug.com                  # 溯源: DOMAIN-SUFFIX,kesug.com
 [包含去重] DOMAIN-SUFFIX,rabbit.tg.meitu.com                  # 溯源: DOMAIN-SUFFIX,tg.meitu.com
 [包含去重] DOMAIN-SUFFIX,mobile2.da.mgtv.com                  # 溯源: DOMAIN-SUFFIX,da.mgtv.com
 [包含去重] DOMAIN-SUFFIX,tagger.opecloud.com                  # 溯源: DOMAIN-SUFFIX,opecloud.com
@@ -2532,6 +2532,7 @@
 [包含去重] DOMAIN-SUFFIX,execreps.actonsoftware.com           # 溯源: DOMAIN-SUFFIX,actonsoftware.com
 [包含去重] DOMAIN-SUFFIX,icslearn.actonsoftware.com           # 溯源: DOMAIN-SUFFIX,actonsoftware.com
 [包含去重] DOMAIN-SUFFIX,jwpepper.actonsoftware.com           # 溯源: DOMAIN-SUFFIX,actonsoftware.com
+[包含去重] DOMAIN-SUFFIX,bullseye.backbeatmedia.com           # 溯源: DOMAIN-SUFFIX,backbeatmedia.com
 [包含去重] DOMAIN-SUFFIX,asotrack1.fluentmobile.com           # 溯源: DOMAIN-SUFFIX,fluentmobile.com
 [包含去重] DOMAIN-SUFFIX,b1-data.ads.heytapmobi.com           # 溯源: DOMAIN-SUFFIX,ads.heytapmobi.com
 [包含去重] DOMAIN-SUFFIX,b2-data.ads.heytapmobi.com           # 溯源: DOMAIN-SUFFIX,ads.heytapmobi.com
@@ -2607,6 +2608,7 @@
 [包含去重] DOMAIN-SUFFIX,www.visionarycompany52.com           # 溯源: DOMAIN-SUFFIX,visionarycompany52.com
 [包含去重] DOMAIN-SUFFIX,www.websiteexploration.com           # 溯源: DOMAIN-SUFFIX,websiteexploration.com
 [包含去重] DOMAIN-SUFFIX,www.yourplanprovisions.com           # 溯源: DOMAIN-SUFFIX,yourplanprovisions.com
+[包含去重] DOMAIN-SUFFIX,adserver1.backbeatmedia.com          # 溯源: DOMAIN-SUFFIX,backbeatmedia.com
 [包含去重] DOMAIN-SUFFIX,partner.service.belboon.com          # 溯源: DOMAIN-SUFFIX,service.belboon.com
 [包含去重] DOMAIN-SUFFIX,config.content-settings.com          # 溯源: DOMAIN-SUFFIX,content-settings.com
 [包含去重] DOMAIN-SUFFIX,tr.actiflip.devisdirect.com          # 溯源: DOMAIN-SUFFIX,devisdirect.com
@@ -2837,6 +2839,7 @@
 [包含去重] DOMAIN-SUFFIX,www.registrovalledelosencinos.com    # 溯源: DOMAIN-SUFFIX,registrovalledelosencinos.com
 [包含去重] DOMAIN-SUFFIX,www.retirementadvisorinsights.com    # 溯源: DOMAIN-SUFFIX,retirementadvisorinsights.com
 [包含去重] DOMAIN-SUFFIX,yzyzh7twaa3j3lg2.undiaenlausj.com    # 溯源: DOMAIN-SUFFIX,undiaenlausj.com
+[包含去重] DOMAIN-SUFFIX,adserver1-images.backbeatmedia.com   # 溯源: DOMAIN-SUFFIX,backbeatmedia.com
 [包含去重] DOMAIN-SUFFIX,analytics-zone-1.api.leadfamly.com   # 溯源: DOMAIN-SUFFIX,leadfamly.com
 [包含去重] DOMAIN-SUFFIX,email-simple-sailthru.branch.rocks   # 溯源: DOMAIN-SUFFIX,branch.rocks
 [包含去重] DOMAIN-SUFFIX,email.email-cusomerio.branch.rocks   # 溯源: DOMAIN-SUFFIX,branch.rocks
