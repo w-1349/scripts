@@ -1,6 +1,6 @@
-# 规则合并审计日志 - 2026-12-19 19:03:04
+# 规则合并审计日志 - 2026-12-20 19:13:47
 # ----------------------------------------------------------
-# 最终规则总数: 241171
+# 最终规则总数: 241540
 # 逻辑精简总数: 3074
 # ----------------------------------------------------------
 
@@ -341,7 +341,6 @@
 [包含去重] DOMAIN-SUFFIX,zen.nuvorel.xyz                      # 溯源: DOMAIN-SUFFIX,nuvorel.xyz
 [包含去重] DOMAIN-SUFFIX,track.tappx.com                      # 溯源: DOMAIN-SUFFIX,tappx.com
 [包含去重] DOMAIN-SUFFIX,openrtb.tds.bid                      # 溯源: DOMAIN-SUFFIX,tds.bid
-[包含去重] DOMAIN-SUFFIX,mc.webvisor.org                      # 溯源: DOMAIN-SUFFIX,webvisor.org
 [包含去重] DOMAIN-SUFFIX,m.atm.youku.com                      # 溯源: DOMAIN-SUFFIX,atm.youku.com
 [包含去重] DOMAIN-SUFFIX,1.allyes.com.cn                      # 溯源: DOMAIN-SUFFIX,allyes.com.cn
 [包含去重] DOMAIN-SUFFIX,a.adsession.com                      # 溯源: DOMAIN-SUFFIX,adsession.com
@@ -2865,6 +2864,7 @@
 [包含去重] DOMAIN-SUFFIX,tr.publicisdrugstore.espmp-agfr.net  # 溯源: DOMAIN-SUFFIX,espmp-agfr.net
 [包含去重] DOMAIN-SUFFIX,lets.go.haymarketmedicalnetwork.com  # 溯源: DOMAIN-SUFFIX,go.haymarketmedicalnetwork.com
 [包含去重] DOMAIN-SUFFIX,scontent.xx.fbcdn.net.iberostar.com  # 溯源: DOMAIN-SUFFIX,fbcdn.net.iberostar.com
+[包含去重] DOMAIN-SUFFIX,datacollector-drru.dt.dbankcloud.ru  # 溯源: DOMAIN-SUFFIX,dt.dbankcloud.ru
 [包含去重] DOMAIN-SUFFIX,eu-mobile.events.data.microsoft.com  # 溯源: DOMAIN-SUFFIX,events.data.microsoft.com
 [包含去重] DOMAIN-SUFFIX,eu-office.events.data.microsoft.com  # 溯源: DOMAIN-SUFFIX,events.data.microsoft.com
 [包含去重] DOMAIN-SUFFIX,japan.secureforms.partnermcafee.com  # 溯源: DOMAIN-SUFFIX,partnermcafee.com
