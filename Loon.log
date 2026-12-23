@@ -1,7 +1,7 @@
-# 规则合并审计日志 - 2026-12-22 20:59:22
+# 规则合并审计日志 - 2026-12-23 20:43:30
 # ----------------------------------------------------------
-# 最终规则总数: 242338
-# 逻辑精简总数: 3074
+# 最终规则总数: 242756
+# 逻辑精简总数: 3075
 # ----------------------------------------------------------
 
 [包含去重] DOMAIN-SUFFIX,s.axon.ai                            # 溯源: DOMAIN-SUFFIX,axon.ai
@@ -2068,6 +2068,7 @@
 [包含去重] DOMAIN-SUFFIX,cdn.kaizenplatform.net               # 溯源: DOMAIN-SUFFIX,kaizenplatform.net
 [包含去重] DOMAIN-SUFFIX,collect-ap2.attraqt.io               # 溯源: DOMAIN-SUFFIX,attraqt.io
 [包含去重] DOMAIN-SUFFIX,collector.leaddyno.com               # 溯源: DOMAIN-SUFFIX,leaddyno.com
+[包含去重] DOMAIN-SUFFIX,counter.wargamings.net               # 溯源: DOMAIN-SUFFIX,wargamings.net
 [包含去重] DOMAIN-SUFFIX,cradver.livejasmin.com               # 溯源: DOMAIN-SUFFIX,livejasmin.com
 [包含去重] DOMAIN-SUFFIX,data.reactandshare.com               # 溯源: DOMAIN-SUFFIX,reactandshare.com
 [包含去重] DOMAIN-SUFFIX,dsp-east.nativeads.com               # 溯源: DOMAIN-SUFFIX,nativeads.com
