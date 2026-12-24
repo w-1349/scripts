@@ -1,0 +1,30 @@
+name: GitHub
+description: 解决GitHub 429请求频繁问题
+open_url: https://github.com/
+author: Yuheng0101[https://github.com/Yuheng0101], sooyaaabo[https://github.com/sooyaaabo]
+homepage: https://loonlab.103516.xyz/Plugin/
+icon: https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/GitHub-01.png
+dns: {}
+rewrites:
+- match: (?i)^https://.*\.githubusercontent\.com/
+  actions:
+  - request_headers:
+      set:
+        Accept-Language: en-us
+- match: (?i)^https://github\.com/
+  actions:
+  - request_headers:
+      set:
+        Accept-Language: en-us
+- name: '[GitHub]将Raw请求自动重定向到CDN'
+  match: (?i)^https?://raw\.githubusercontent\.com/.+
+  actions:
+  - request_script:
+      name: '[GitHub]将Raw请求自动重定向到CDN'
+      url: https://loon.103516.xyz/Script/GitHub/GitRawAutoCDN.js
+      timeout: 5
+mitm:
+  hostnames:
+    includes:
+    - github.com
+    - '*.githubusercontent.com'
