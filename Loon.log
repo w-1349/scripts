@@ -1,7 +1,7 @@
-# 规则合并审计日志 - 2026-12-28 22:53:15
+# 规则合并审计日志 - 2026-12-29 22:00:07
 # ----------------------------------------------------------
-# 最终规则总数: 244380
-# 逻辑精简总数: 2966
+# 最终规则总数: 246267
+# 逻辑精简总数: 2971
 # ----------------------------------------------------------
 
 [包含去重] DOMAIN-SUFFIX,s.axon.ai                            # 溯源: DOMAIN-SUFFIX,axon.ai
@@ -1102,6 +1102,7 @@
 [包含去重] DOMAIN-SUFFIX,collect.mxapis.com                   # 溯源: DOMAIN-SUFFIX,mxapis.com
 [包含去重] DOMAIN-SUFFIX,cpm.showcasead.com                   # 溯源: DOMAIN-SUFFIX,showcasead.com
 [包含去重] DOMAIN-SUFFIX,crt.livejasmin.com                   # 溯源: DOMAIN-SUFFIX,livejasmin.com
+[包含去重] DOMAIN-SUFFIX,data.aonunited.com                   # 溯源: DOMAIN-SUFFIX,aonunited.com
 [包含去重] DOMAIN-SUFFIX,dmp.eland-tech.com                   # 溯源: DOMAIN-SUFFIX,eland-tech.com
 [包含去重] DOMAIN-SUFFIX,docfind.oewabox.at                   # 溯源: DOMAIN-SUFFIX,oewabox.at
 [包含去重] DOMAIN-SUFFIX,dtde-test.mno.link                   # 溯源: DOMAIN-SUFFIX,mno.link
@@ -1261,8 +1262,8 @@
 [包含去重] DOMAIN-SUFFIX,in.treasuredata.com                  # 溯源: DOMAIN-SUFFIX,treasuredata.com
 [包含去重] DOMAIN-SUFFIX,px.srvcs.tumblr.com                  # 溯源: DOMAIN-SUFFIX,srvcs.tumblr.com
 [包含去重] DOMAIN-SUFFIX,adimg.uve.weibo.com                  # 溯源: DOMAIN-SUFFIX,uve.weibo.com
-[包含去重] DOMAIN-SUFFIX,click.uve.weibo.com                  # 溯源: DOMAIN-SUFFIX,uve.weibo.com
 [包含去重] DOMAIN-SUFFIX,wbapp.uve.weibo.com                  # 溯源: DOMAIN-SUFFIX,uve.weibo.com
+[包含去重] DOMAIN-SUFFIX,click.uve.weibo.com                  # 溯源: DOMAIN-SUFFIX,uve.weibo.com
 [包含去重] DOMAIN-SUFFIX,as.wieistmeineip.de                  # 溯源: DOMAIN-SUFFIX,wieistmeineip.de
 [包含去重] DOMAIN-SUFFIX,yk-ssp.ad.youku.com                  # 溯源: DOMAIN-SUFFIX,ad.youku.com
 [包含去重] DOMAIN-SUFFIX,count.atm.youku.com                  # 溯源: DOMAIN-SUFFIX,atm.youku.com
@@ -2045,6 +2046,7 @@
 [包含去重] DOMAIN-SUFFIX,secure.statcounter.com               # 溯源: DOMAIN-SUFFIX,statcounter.com
 [包含去重] DOMAIN-SUFFIX,creative.stripchat.com               # 溯源: DOMAIN-SUFFIX,stripchat.com
 [包含去重] DOMAIN-SUFFIX,track.venatusmedia.com               # 溯源: DOMAIN-SUFFIX,venatusmedia.com
+[包含去重] DOMAIN-SUFFIX,sdkclick.uve.weibo.com               # 溯源: DOMAIN-SUFFIX,uve.weibo.com
 [包含去重] DOMAIN-SUFFIX,metrics.williamhill.es               # 溯源: DOMAIN-SUFFIX,williamhill.es
 [包含去重] DOMAIN-SUFFIX,data.mistat.xiaomi.com               # 溯源: DOMAIN-SUFFIX,mistat.xiaomi.com
 [包含去重] DOMAIN-SUFFIX,006.free-counter.co.uk               # 溯源: DOMAIN-SUFFIX,free-counter.co.uk
@@ -2538,6 +2540,7 @@
 [包含去重] DOMAIN-SUFFIX,mobile-service.segment.com           # 溯源: DOMAIN-SUFFIX,segment.com
 [包含去重] DOMAIN-SUFFIX,adspyglass.semuadisini.xyz           # 溯源: DOMAIN-SUFFIX,semuadisini.xyz
 [包含去重] DOMAIN-SUFFIX,img.ads.taptapnetworks.com           # 溯源: DOMAIN-SUFFIX,ads.taptapnetworks.com
+[包含去重] DOMAIN-SUFFIX,bootrealtime.uve.weibo.com           # 溯源: DOMAIN-SUFFIX,uve.weibo.com
 [包含去重] DOMAIN-SUFFIX,analytics-cf.bigcrunch.com           # 溯源: DOMAIN-SUFFIX,bigcrunch.com
 [包含去重] DOMAIN-SUFFIX,archsmarter.usesfathom.com           # 溯源: DOMAIN-SUFFIX,usesfathom.com
 [包含去重] DOMAIN-SUFFIX,backend-ssp.adstudio.cloud           # 溯源: DOMAIN-SUFFIX,adstudio.cloud
@@ -2608,6 +2611,7 @@
 [包含去重] DOMAIN-SUFFIX,stg-data.ads.heytapmobi.com          # 溯源: DOMAIN-SUFFIX,ads.heytapmobi.com
 [包含去重] DOMAIN-SUFFIX,nojscontainer.pepperjam.com          # 溯源: DOMAIN-SUFFIX,pepperjam.com
 [包含去重] DOMAIN-SUFFIX,o-sdk.mediation.unity3d.com          # 溯源: DOMAIN-SUFFIX,mediation.unity3d.com
+[包含去重] DOMAIN-SUFFIX,preload-click.uve.weibo.com          # 溯源: DOMAIN-SUFFIX,uve.weibo.com
 [包含去重] DOMAIN-SUFFIX,adsatt.abcnews.starwave.com          # 溯源: DOMAIN-SUFFIX,starwave.com
 [包含去重] DOMAIN-SUFFIX,alpha.easy-hit-counters.com          # 溯源: DOMAIN-SUFFIX,easy-hit-counters.com
 [包含去重] DOMAIN-SUFFIX,autodiscover.livejasmin.com          # 溯源: DOMAIN-SUFFIX,livejasmin.com
@@ -2792,6 +2796,7 @@
 [包含去重] DOMAIN-SUFFIX,wildcard.moatads.com.edgekey.net     # 溯源: DOMAIN-SUFFIX,moatads.com.edgekey.net
 [包含去重] DOMAIN-SUFFIX,tr.axa-millesimes.espmp-aufr.net     # 溯源: DOMAIN-SUFFIX,espmp-aufr.net
 [包含去重] DOMAIN-SUFFIX,umwatsonc.telemetry.microsoft.us     # 溯源: DOMAIN-SUFFIX,telemetry.microsoft.us
+[包含去重] DOMAIN-SUFFIX,preload-impression.uve.weibo.com     # 溯源: DOMAIN-SUFFIX,uve.weibo.com
 [包含去重] DOMAIN-SUFFIX,adppartner.solutions.adpinfo.com     # 溯源: DOMAIN-SUFFIX,adpinfo.com
 [包含去重] DOMAIN-SUFFIX,click1.email-postup.branch.rocks     # 溯源: DOMAIN-SUFFIX,branch.rocks
 [包含去重] DOMAIN-SUFFIX,data-failover.eroadvertising.com     # 溯源: DOMAIN-SUFFIX,eroadvertising.com
