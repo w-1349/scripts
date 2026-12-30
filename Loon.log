@@ -1,7 +1,7 @@
-# 规则合并审计日志 - 2026-12-29 22:00:07
+# 规则合并审计日志 - 2026-12-30 21:12:26
 # ----------------------------------------------------------
-# 最终规则总数: 246267
-# 逻辑精简总数: 2971
+# 最终规则总数: 246089
+# 逻辑精简总数: 2972
 # ----------------------------------------------------------
 
 [包含去重] DOMAIN-SUFFIX,s.axon.ai                            # 溯源: DOMAIN-SUFFIX,axon.ai
@@ -275,6 +275,7 @@
 [包含去重] DOMAIN-SUFFIX,msn.tns-cs.net                       # 溯源: DOMAIN-SUFFIX,tns-cs.net
 [包含去重] DOMAIN-SUFFIX,nbimg.dt00.net                       # 溯源: DOMAIN-SUFFIX,dt00.net
 [包含去重] DOMAIN-SUFFIX,orf.oewabox.at                       # 溯源: DOMAIN-SUFFIX,oewabox.at
+[包含去重] DOMAIN-SUFFIX,prof.estat.com                       # 溯源: DOMAIN-SUFFIX,estat.com
 [包含去重] DOMAIN-SUFFIX,px.effirst.com                       # 溯源: DOMAIN-SUFFIX,effirst.com
 [包含去重] DOMAIN-SUFFIX,qzs.gdtimg.com                       # 溯源: DOMAIN-SUFFIX,gdtimg.com
 [包含去重] DOMAIN-SUFFIX,rmcdn.2mdn.net                       # 溯源: DOMAIN-SUFFIX,2mdn.net
